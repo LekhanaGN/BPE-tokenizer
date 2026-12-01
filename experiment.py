@@ -1,23 +1,30 @@
+from tokenizer.utils import get_stats
+
+
 def text_to_bytes(text):
-    # Convert text into a list of UTF-8 byte values
-    unicode=([ord(c) for c in text])
-    unitobyte=(text.encode("utf-8"))
-    return (list(unitobyte))
-    pass
+    return list(text.encode("utf-8"))
 
 
 def bytes_to_text(tokens):
-    # Convert byte values back into the original text
-    bytess=bytes(tokens)
-    return bytess.decode("utf-8")
-    pass
+    return bytes(tokens).decode("utf-8")
 
-text = "Hello world 😊"
+
+text = "aaabdaaabac"
 
 tokens = text_to_bytes(text)
-print(tokens)
+print("Original text:", text)
+print("Tokens:", tokens)
 
-decoded = bytes_to_text(tokens)
-print(decoded)
+stats = get_stats(tokens)
+print("\nPair frequencies:")
 
-print(text == decoded)
+for pair, count in stats.items():
+    print(pair, ":", count)
+
+if stats:
+    most_frequent = max(stats, key=stats.get)
+
+    print("\nMost frequent pair:", most_frequent)
+    print("Frequency:", stats[most_frequent])
+
+print("\nDecoded text:", bytes_to_text(tokens))

@@ -1,0 +1,86 @@
+{
+    "quick_mode": false,
+    "seed": 42,
+    "training_bytes": 89999,
+    "bytes_per_language_budget": 30000,
+    "corpus_sha256": "b95cfac81f95f9d19bd046f035e08ed517565118e183696c74fdd4b7f5acf5cf",
+    "vocab_sizes": [
+        512,
+        1024,
+        2048
+    ],
+    "models": [
+        {
+            "tokenizer": "basic",
+            "requested_vocab_size": 512,
+            "actual_vocab_size": 512,
+            "learned_merges": 256,
+            "training_time_sec": 6.654446,
+            "model": "models\\multilingual\\basic_512.model.json"
+        },
+        {
+            "tokenizer": "basic",
+            "requested_vocab_size": 1024,
+            "actual_vocab_size": 1024,
+            "learned_merges": 768,
+            "training_time_sec": 19.573314,
+            "model": "models\\multilingual\\basic_1024.model.json"
+        },
+        {
+            "tokenizer": "basic",
+            "requested_vocab_size": 2048,
+            "actual_vocab_size": 2048,
+            "learned_merges": 1792,
+            "training_time_sec": 38.35975,
+            "model": "models\\multilingual\\basic_2048.model.json"
+        },
+        {
+            "tokenizer": "regex",
+            "requested_vocab_size": 512,
+            "actual_vocab_size": 512,
+            "learned_merges": 256,
+            "training_time_sec": 9.669692,
+            "model": "models\\multilingual\\regex_512.model.json"
+        },
+        {
+            "tokenizer": "regex",
+            "requested_vocab_size": 1024,
+            "actual_vocab_size": 1024,
+            "learned_merges": 768,
+            "training_time_sec": 27.18909,
+            "model": "models\\multilingual\\regex_1024.model.json"
+        },
+        {
+            "tokenizer": "regex",
+            "requested_vocab_size": 2048,
+            "actual_vocab_size": 2048,
+            "learned_merges": 1792,
+            "training_time_sec": 63.203825,
+            "model": "models\\multilingual\\regex_2048.model.json"
+        },
+        {
+            "tokenizer": "indic",
+            "requested_vocab_size": 512,
+            "actual_vocab_size": 512,
+            "learned_merges": 256,
+            "training_time_sec": 9.369836,
+            "model": "models\\multilingual\\indic_512.model.json"
+        },
+        {
+            "tokenizer": "indic",
+            "requested_vocab_size": 1024,
+            "actual_vocab_size": 1024,
+            "learned_merges": 768,
+            "training_time_sec": 22.423033,
+            "model": "models\\multilingual\\indic_1024.model.json"
+        },
+        {
+            "tokenizer": "indic",
+            "requested_vocab_size": 2048,
+            "actual_vocab_size": 2048,
+            "learned_merges": 1792,
+            "training_time_sec": 45.889633,
+            "model": "models\\multilingual\\indic_2048.model.json"
+        }
+    ]
+}

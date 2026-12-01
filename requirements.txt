@@ -2,3 +2,4 @@ regex
 pytest
 matplotlib
 tiktoken
+datasets

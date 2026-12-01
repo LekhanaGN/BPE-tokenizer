@@ -1,0 +1,2511 @@
+{
+    "tokenizer": "BasicTokenizer",
+    "input_text": "ಕನ್ನಡ",
+    "original_bytes": 15,
+    "utf8_bytes": [
+        224,
+        178,
+        149,
+        224,
+        178,
+        168,
+        224,
+        179,
+        141,
+        224,
+        178,
+        168,
+        224,
+        178,
+        161
+    ],
+    "character_count": 5,
+    "vocabulary_size": 512,
+    "chunks": [
+        {
+            "chunk_index": 0,
+            "text": "ಕನ್ನಡ",
+            "initial_tokens": [
+                224,
+                178,
+                149,
+                224,
+                178,
+                168,
+                224,
+                179,
+                141,
+                224,
+                178,
+                168,
+                224,
+                178,
+                161
+            ],
+            "initial_token_details": [
+                {
+                    "id": 224,
+                    "text": "�",
+                    "bytes": [
+                        224
+                    ],
+                    "hex": "e0",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 178,
+                    "text": "�",
+                    "bytes": [
+                        178
+                    ],
+                    "hex": "b2",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 149,
+                    "text": "�",
+                    "bytes": [
+                        149
+                    ],
+                    "hex": "95",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 224,
+                    "text": "�",
+                    "bytes": [
+                        224
+                    ],
+                    "hex": "e0",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 178,
+                    "text": "�",
+                    "bytes": [
+                        178
+                    ],
+                    "hex": "b2",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 168,
+                    "text": "�",
+                    "bytes": [
+                        168
+                    ],
+                    "hex": "a8",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 224,
+                    "text": "�",
+                    "bytes": [
+                        224
+                    ],
+                    "hex": "e0",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 179,
+                    "text": "�",
+                    "bytes": [
+                        179
+                    ],
+                    "hex": "b3",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 141,
+                    "text": "�",
+                    "bytes": [
+                        141
+                    ],
+                    "hex": "8d",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 224,
+                    "text": "�",
+                    "bytes": [
+                        224
+                    ],
+                    "hex": "e0",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 178,
+                    "text": "�",
+                    "bytes": [
+                        178
+                    ],
+                    "hex": "b2",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 168,
+                    "text": "�",
+                    "bytes": [
+                        168
+                    ],
+                    "hex": "a8",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 224,
+                    "text": "�",
+                    "bytes": [
+                        224
+                    ],
+                    "hex": "e0",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 178,
+                    "text": "�",
+                    "bytes": [
+                        178
+                    ],
+                    "hex": "b2",
+                    "byte_count": 1,
+                    "is_special": false
+                },
+                {
+                    "id": 161,
+                    "text": "�",
+                    "bytes": [
+                        161
+                    ],
+                    "hex": "a1",
+                    "byte_count": 1,
+                    "is_special": false
+                }
+            ],
+            "steps": [
+                {
+                    "iteration": 1,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        224,
+                        178,
+                        149,
+                        224,
+                        178,
+                        168,
+                        224,
+                        179,
+                        141,
+                        224,
+                        178,
+                        168,
+                        224,
+                        178,
+                        161
+                    ],
+                    "tokens_after": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        224,
+                        179,
+                        141,
+                        256,
+                        168,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                224,
+                                178
+                            ],
+                            "left": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 178,
+                                "text": "�",
+                                "bytes": [
+                                    178
+                                ],
+                                "hex": "b2",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 4,
+                            "learned_merge": true,
+                            "merge_id": 256
+                        },
+                        {
+                            "pair": [
+                                168,
+                                224
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 2,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                178,
+                                168
+                            ],
+                            "left": {
+                                "id": 178,
+                                "text": "�",
+                                "bytes": [
+                                    178
+                                ],
+                                "hex": "b2",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 2,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                141,
+                                224
+                            ],
+                            "left": {
+                                "id": 141,
+                                "text": "�",
+                                "bytes": [
+                                    141
+                                ],
+                                "hex": "8d",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                149,
+                                224
+                            ],
+                            "left": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                178,
+                                149
+                            ],
+                            "left": {
+                                "id": 178,
+                                "text": "�",
+                                "bytes": [
+                                    178
+                                ],
+                                "hex": "b2",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                178,
+                                161
+                            ],
+                            "left": {
+                                "id": 178,
+                                "text": "�",
+                                "bytes": [
+                                    178
+                                ],
+                                "hex": "b2",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                179,
+                                141
+                            ],
+                            "left": {
+                                "id": 179,
+                                "text": "�",
+                                "bytes": [
+                                    179
+                                ],
+                                "hex": "b3",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 141,
+                                "text": "�",
+                                "bytes": [
+                                    141
+                                ],
+                                "hex": "8d",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                224,
+                                179
+                            ],
+                            "left": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 179,
+                                "text": "�",
+                                "bytes": [
+                                    179
+                                ],
+                                "hex": "b3",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 258
+                        }
+                    ],
+                    "selected_pair": [
+                        224,
+                        178
+                    ],
+                    "selected_pair_frequency": 4,
+                    "new_token": {
+                        "id": 256,
+                        "text": "�",
+                        "bytes": [
+                            224,
+                            178
+                        ],
+                        "hex": "e0 b2",
+                        "byte_count": 2,
+                        "is_special": false
+                    },
+                    "token_count_before": 15,
+                    "token_count_after": 11,
+                    "tokens_removed": 4
+                },
+                {
+                    "iteration": 2,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        224,
+                        179,
+                        141,
+                        256,
+                        168,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        258,
+                        141,
+                        256,
+                        168,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                256,
+                                168
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 2,
+                            "learned_merge": true,
+                            "merge_id": 303
+                        },
+                        {
+                            "pair": [
+                                141,
+                                256
+                            ],
+                            "left": {
+                                "id": 141,
+                                "text": "�",
+                                "bytes": [
+                                    141
+                                ],
+                                "hex": "8d",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                149,
+                                256
+                            ],
+                            "left": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                224
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                256
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                179,
+                                141
+                            ],
+                            "left": {
+                                "id": 179,
+                                "text": "�",
+                                "bytes": [
+                                    179
+                                ],
+                                "hex": "b3",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 141,
+                                "text": "�",
+                                "bytes": [
+                                    141
+                                ],
+                                "hex": "8d",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                224,
+                                179
+                            ],
+                            "left": {
+                                "id": 224,
+                                "text": "�",
+                                "bytes": [
+                                    224
+                                ],
+                                "hex": "e0",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 179,
+                                "text": "�",
+                                "bytes": [
+                                    179
+                                ],
+                                "hex": "b3",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 258
+                        },
+                        {
+                            "pair": [
+                                256,
+                                149
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 320
+                        },
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        }
+                    ],
+                    "selected_pair": [
+                        224,
+                        179
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 258,
+                        "text": "�",
+                        "bytes": [
+                            224,
+                            179
+                        ],
+                        "hex": "e0 b3",
+                        "byte_count": 2,
+                        "is_special": false
+                    },
+                    "token_count_before": 11,
+                    "token_count_after": 10,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 3,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        258,
+                        141,
+                        256,
+                        168,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        262,
+                        256,
+                        168,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                256,
+                                168
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 2,
+                            "learned_merge": true,
+                            "merge_id": 303
+                        },
+                        {
+                            "pair": [
+                                141,
+                                256
+                            ],
+                            "left": {
+                                "id": 141,
+                                "text": "�",
+                                "bytes": [
+                                    141
+                                ],
+                                "hex": "8d",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                149,
+                                256
+                            ],
+                            "left": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                256
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                258
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 258,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    179
+                                ],
+                                "hex": "e0 b3",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                256,
+                                149
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 320
+                        },
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        },
+                        {
+                            "pair": [
+                                258,
+                                141
+                            ],
+                            "left": {
+                                "id": 258,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    179
+                                ],
+                                "hex": "e0 b3",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 141,
+                                "text": "�",
+                                "bytes": [
+                                    141
+                                ],
+                                "hex": "8d",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 262
+                        }
+                    ],
+                    "selected_pair": [
+                        258,
+                        141
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 262,
+                        "text": "್",
+                        "bytes": [
+                            224,
+                            179,
+                            141
+                        ],
+                        "hex": "e0 b3 8d",
+                        "byte_count": 3,
+                        "is_special": false
+                    },
+                    "token_count_before": 10,
+                    "token_count_after": 9,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 4,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        262,
+                        256,
+                        168,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        264,
+                        168,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                256,
+                                168
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 2,
+                            "learned_merge": true,
+                            "merge_id": 303
+                        },
+                        {
+                            "pair": [
+                                149,
+                                256
+                            ],
+                            "left": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                256
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                262
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 262,
+                                "text": "್",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141
+                                ],
+                                "hex": "e0 b3 8d",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                256,
+                                149
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 320
+                        },
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        },
+                        {
+                            "pair": [
+                                262,
+                                256
+                            ],
+                            "left": {
+                                "id": 262,
+                                "text": "್",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141
+                                ],
+                                "hex": "e0 b3 8d",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 264
+                        }
+                    ],
+                    "selected_pair": [
+                        262,
+                        256
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 264,
+                        "text": "್�",
+                        "bytes": [
+                            224,
+                            179,
+                            141,
+                            224,
+                            178
+                        ],
+                        "hex": "e0 b3 8d e0 b2",
+                        "byte_count": 5,
+                        "is_special": false
+                    },
+                    "token_count_before": 9,
+                    "token_count_after": 8,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 5,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        256,
+                        149,
+                        256,
+                        168,
+                        264,
+                        168,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        256,
+                        149,
+                        303,
+                        264,
+                        168,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                149,
+                                256
+                            ],
+                            "left": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                256
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                264
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 264,
+                                "text": "್�",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b3 8d e0 b2",
+                                "byte_count": 5,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                256,
+                                149
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 320
+                        },
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        },
+                        {
+                            "pair": [
+                                256,
+                                168
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 303
+                        },
+                        {
+                            "pair": [
+                                264,
+                                168
+                            ],
+                            "left": {
+                                "id": 264,
+                                "text": "್�",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b3 8d e0 b2",
+                                "byte_count": 5,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 384
+                        }
+                    ],
+                    "selected_pair": [
+                        256,
+                        168
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 303,
+                        "text": "ನ",
+                        "bytes": [
+                            224,
+                            178,
+                            168
+                        ],
+                        "hex": "e0 b2 a8",
+                        "byte_count": 3,
+                        "is_special": false
+                    },
+                    "token_count_before": 8,
+                    "token_count_after": 7,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 6,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        256,
+                        149,
+                        303,
+                        264,
+                        168,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        320,
+                        303,
+                        264,
+                        168,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                149,
+                                303
+                            ],
+                            "left": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                168,
+                                256
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                256,
+                                149
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 149,
+                                "text": "�",
+                                "bytes": [
+                                    149
+                                ],
+                                "hex": "95",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 320
+                        },
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        },
+                        {
+                            "pair": [
+                                264,
+                                168
+                            ],
+                            "left": {
+                                "id": 264,
+                                "text": "್�",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b3 8d e0 b2",
+                                "byte_count": 5,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 384
+                        },
+                        {
+                            "pair": [
+                                303,
+                                264
+                            ],
+                            "left": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 264,
+                                "text": "್�",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b3 8d e0 b2",
+                                "byte_count": 5,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        }
+                    ],
+                    "selected_pair": [
+                        256,
+                        149
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 320,
+                        "text": "ಕ",
+                        "bytes": [
+                            224,
+                            178,
+                            149
+                        ],
+                        "hex": "e0 b2 95",
+                        "byte_count": 3,
+                        "is_special": false
+                    },
+                    "token_count_before": 7,
+                    "token_count_after": 6,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 7,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        320,
+                        303,
+                        264,
+                        168,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        320,
+                        303,
+                        384,
+                        256,
+                        161
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                168,
+                                256
+                            ],
+                            "left": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        },
+                        {
+                            "pair": [
+                                264,
+                                168
+                            ],
+                            "left": {
+                                "id": 264,
+                                "text": "್�",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b3 8d e0 b2",
+                                "byte_count": 5,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 168,
+                                "text": "�",
+                                "bytes": [
+                                    168
+                                ],
+                                "hex": "a8",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 384
+                        },
+                        {
+                            "pair": [
+                                303,
+                                264
+                            ],
+                            "left": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 264,
+                                "text": "್�",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b3 8d e0 b2",
+                                "byte_count": 5,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                320,
+                                303
+                            ],
+                            "left": {
+                                "id": 320,
+                                "text": "ಕ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    149
+                                ],
+                                "hex": "e0 b2 95",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        }
+                    ],
+                    "selected_pair": [
+                        264,
+                        168
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 384,
+                        "text": "್ನ",
+                        "bytes": [
+                            224,
+                            179,
+                            141,
+                            224,
+                            178,
+                            168
+                        ],
+                        "hex": "e0 b3 8d e0 b2 a8",
+                        "byte_count": 6,
+                        "is_special": false
+                    },
+                    "token_count_before": 6,
+                    "token_count_after": 5,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 8,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        320,
+                        303,
+                        384,
+                        256,
+                        161
+                    ],
+                    "tokens_after": [
+                        320,
+                        303,
+                        384,
+                        405
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                256,
+                                161
+                            ],
+                            "left": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 161,
+                                "text": "�",
+                                "bytes": [
+                                    161
+                                ],
+                                "hex": "a1",
+                                "byte_count": 1,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 405
+                        },
+                        {
+                            "pair": [
+                                303,
+                                384
+                            ],
+                            "left": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 384,
+                                "text": "್ನ",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b3 8d e0 b2 a8",
+                                "byte_count": 6,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 411
+                        },
+                        {
+                            "pair": [
+                                320,
+                                303
+                            ],
+                            "left": {
+                                "id": 320,
+                                "text": "ಕ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    149
+                                ],
+                                "hex": "e0 b2 95",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                384,
+                                256
+                            ],
+                            "left": {
+                                "id": 384,
+                                "text": "್ನ",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b3 8d e0 b2 a8",
+                                "byte_count": 6,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 256,
+                                "text": "�",
+                                "bytes": [
+                                    224,
+                                    178
+                                ],
+                                "hex": "e0 b2",
+                                "byte_count": 2,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        }
+                    ],
+                    "selected_pair": [
+                        256,
+                        161
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 405,
+                        "text": "ಡ",
+                        "bytes": [
+                            224,
+                            178,
+                            161
+                        ],
+                        "hex": "e0 b2 a1",
+                        "byte_count": 3,
+                        "is_special": false
+                    },
+                    "token_count_before": 5,
+                    "token_count_after": 4,
+                    "tokens_removed": 1
+                },
+                {
+                    "iteration": 9,
+                    "chunk_index": 0,
+                    "tokens_before": [
+                        320,
+                        303,
+                        384,
+                        405
+                    ],
+                    "tokens_after": [
+                        320,
+                        411,
+                        405
+                    ],
+                    "pair_frequencies": [
+                        {
+                            "pair": [
+                                303,
+                                384
+                            ],
+                            "left": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 384,
+                                "text": "್ನ",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b3 8d e0 b2 a8",
+                                "byte_count": 6,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": true,
+                            "merge_id": 411
+                        },
+                        {
+                            "pair": [
+                                320,
+                                303
+                            ],
+                            "left": {
+                                "id": 320,
+                                "text": "ಕ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    149
+                                ],
+                                "hex": "e0 b2 95",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 303,
+                                "text": "ನ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b2 a8",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        },
+                        {
+                            "pair": [
+                                384,
+                                405
+                            ],
+                            "left": {
+                                "id": 384,
+                                "text": "್ನ",
+                                "bytes": [
+                                    224,
+                                    179,
+                                    141,
+                                    224,
+                                    178,
+                                    168
+                                ],
+                                "hex": "e0 b3 8d e0 b2 a8",
+                                "byte_count": 6,
+                                "is_special": false
+                            },
+                            "right": {
+                                "id": 405,
+                                "text": "ಡ",
+                                "bytes": [
+                                    224,
+                                    178,
+                                    161
+                                ],
+                                "hex": "e0 b2 a1",
+                                "byte_count": 3,
+                                "is_special": false
+                            },
+                            "frequency": 1,
+                            "learned_merge": false,
+                            "merge_id": null
+                        }
+                    ],
+                    "selected_pair": [
+                        303,
+                        384
+                    ],
+                    "selected_pair_frequency": 1,
+                    "new_token": {
+                        "id": 411,
+                        "text": "ನ್ನ",
+                        "bytes": [
+                            224,
+                            178,
+                            168,
+                            224,
+                            179,
+                            141,
+                            224,
+                            178,
+                            168
+                        ],
+                        "hex": "e0 b2 a8 e0 b3 8d e0 b2 a8",
+                        "byte_count": 9,
+                        "is_special": false
+                    },
+                    "token_count_before": 4,
+                    "token_count_after": 3,
+                    "tokens_removed": 1
+                }
+            ],
+            "final_tokens": [
+                320,
+                411,
+                405
+            ],
+            "final_token_details": [
+                {
+                    "id": 320,
+                    "text": "ಕ",
+                    "bytes": [
+                        224,
+                        178,
+                        149
+                    ],
+                    "hex": "e0 b2 95",
+                    "byte_count": 3,
+                    "is_special": false
+                },
+                {
+                    "id": 411,
+                    "text": "ನ್ನ",
+                    "bytes": [
+                        224,
+                        178,
+                        168,
+                        224,
+                        179,
+                        141,
+                        224,
+                        178,
+                        168
+                    ],
+                    "hex": "e0 b2 a8 e0 b3 8d e0 b2 a8",
+                    "byte_count": 9,
+                    "is_special": false
+                },
+                {
+                    "id": 405,
+                    "text": "ಡ",
+                    "bytes": [
+                        224,
+                        178,
+                        161
+                    ],
+                    "hex": "e0 b2 a1",
+                    "byte_count": 3,
+                    "is_special": false
+                }
+            ],
+            "total_iterations": 9
+        }
+    ],
+    "chunk_count": 1,
+    "total_iterations": 9,
+    "final_tokens": [
+        320,
+        411,
+        405
+    ],
+    "final_token_details": [
+        {
+            "id": 320,
+            "text": "ಕ",
+            "bytes": [
+                224,
+                178,
+                149
+            ],
+            "hex": "e0 b2 95",
+            "byte_count": 3,
+            "is_special": false
+        },
+        {
+            "id": 411,
+            "text": "ನ್ನ",
+            "bytes": [
+                224,
+                178,
+                168,
+                224,
+                179,
+                141,
+                224,
+                178,
+                168
+            ],
+            "hex": "e0 b2 a8 e0 b3 8d e0 b2 a8",
+            "byte_count": 9,
+            "is_special": false
+        },
+        {
+            "id": 405,
+            "text": "ಡ",
+            "bytes": [
+                224,
+                178,
+                161
+            ],
+            "hex": "e0 b2 a1",
+            "byte_count": 3,
+            "is_special": false
+        }
+    ],
+    "final_token_count": 3,
+    "compression_ratio": 5.0,
+    "token_reduction_percent": 80.0,
+    "decoded_text": "ಕನ್ನಡ",
+    "round_trip_success": true,
+    "matches_actual_encoding": true
+}

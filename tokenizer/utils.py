@@ -1,5 +1,7 @@
-def get_stats(tokens):
-    counts = {}
+def get_stats(tokens, counts=None):
+
+    if counts is None:
+        counts = {}
 
     for pair in zip(tokens, tokens[1:]):
         counts[pair] = counts.get(pair, 0) + 1
@@ -8,6 +10,7 @@ def get_stats(tokens):
 
 
 def merge(tokens, pair, new_id):
+
     new_tokens = []
     i = 0
 

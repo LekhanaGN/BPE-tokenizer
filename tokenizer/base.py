@@ -7,6 +7,7 @@ class Tokenizer(ABC):
 
     def __init__(self):
         self.merges = {}
+        self.pattern = None
         self.vocab = self.build_vocab()
 
     @abstractmethod
@@ -18,6 +19,7 @@ class Tokenizer(ABC):
         pass
 
     def decode(self, tokens):
+
         data = b"".join(
             self.vocab[token_id] for token_id in tokens
         )
@@ -50,6 +52,7 @@ class Tokenizer(ABC):
             "version": 1,
             "tokenizer_type": type(self).__name__,
             "vocab_size": len(self.vocab),
+            "pattern": self.pattern,
             "merges": [
                 {
                     "pair": list(pair),
@@ -72,12 +75,14 @@ class Tokenizer(ABC):
             for token_id, token_bytes in sorted(
                 self.vocab.items()
             ):
+
                 token_text = token_bytes.decode(
                     "utf-8",
                     errors="replace"
                 )
 
                 if token_id in reverse_merges:
+
                     pair = reverse_merges[token_id]
 
                     f.write(
@@ -86,6 +91,7 @@ class Tokenizer(ABC):
                     )
 
                 else:
+
                     f.write(
                         f"{token_id}: {token_text!r} "
                         f"{token_bytes!r}\n"
@@ -104,6 +110,8 @@ class Tokenizer(ABC):
 
         if model["tokenizer_type"] != type(self).__name__:
             raise ValueError("Incorrect tokenizer type")
+
+        self.pattern = model.get("pattern")
 
         self.merges = {
             tuple(item["pair"]): item["id"]

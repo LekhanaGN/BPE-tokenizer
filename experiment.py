@@ -1,42 +1,28 @@
-from tokenizer.utils import get_stats, merge
+from tokenizer import BasicTokenizer
 
 
-def text_to_bytes(text):
-    return list(text.encode("utf-8"))
-
-
-def bytes_to_text(tokens):
-    return bytes(tokens).decode("utf-8")
-
+tokenizer = BasicTokenizer()
 
 text = "aaabdaaabac"
 
-tokens = text_to_bytes(text)
+print("Training text:", text)
+print()
 
-print("Original text:", text)
-print("Original tokens:", tokens)
+tokens = tokenizer.train(
+    text,
+    vocab_size=259,
+    verbose=True
+)
 
-stats = get_stats(tokens)
+print("\nLearned merge rules:")
 
-print("\nPair frequencies:")
-for pair, count in stats.items():
-    print(pair, ":", count)
+for pair, new_id in tokenizer.merges.items():
+    print(pair, "->", new_id)
 
-if stats:
-    most_frequent = max(stats, key=stats.get)
+print("\nLearned vocabulary:")
 
-    print("\nMost frequent pair:", most_frequent)
+for token_id, value in tokenizer.vocab.items():
+    if token_id >= 256:
+        print(token_id, "->", value)
 
-    new_id = 256
-
-    merged_tokens = merge(tokens, most_frequent, new_id)
-
-    print("New token ID:", new_id)
-    print("Merged tokens:", merged_tokens)
-
-    print("\nOriginal token count:", len(tokens))
-    print("Merged token count:", len(merged_tokens))
-
-    compression_ratio = len(tokens) / len(merged_tokens)
-
-    print("Compression ratio:", round(compression_ratio, 2))
+print("\nFinal tokens:", tokens)

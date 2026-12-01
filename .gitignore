@@ -1,15 +1,17 @@
-# Python environment
+# Virtual environments
 .venv/
 venv/
+env/
 
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
 
-# Testing
+# Testing and coverage
 .pytest_cache/
 .coverage
+coverage.xml
 htmlcov/
 
 # Downloaded datasets
@@ -18,13 +20,22 @@ data/wikipedia/
 # Generated training corpus
 models/multilingual/training_corpus.txt
 
-# Environment variables
-.env
+# Temporary visualization exports
+results/merge_trace_*.json
 
-# IDE files
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
 .vscode/
 .idea/
 
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Temporary files
+*.tmp
+*.log

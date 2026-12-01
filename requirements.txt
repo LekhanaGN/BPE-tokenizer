@@ -1,5 +1,7 @@
 regex
 pytest
-matplotlib
 tiktoken
+matplotlib
 datasets
+streamlit
+pandas

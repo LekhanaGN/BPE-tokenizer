@@ -1,46 +1,42 @@
 from tokenizer import BasicTokenizer
 
 
-tokenizer = BasicTokenizer()
+def main():
 
-training_text = "aaabdaaabac"
+    tokenizer = BasicTokenizer()
 
-print("Training text:", training_text)
+    tokenizer.load("models/basic.model.json")
 
-tokenizer.train(
-    training_text,
-    vocab_size=259,
-    verbose=True
-)
+    test_texts = [
+        "aaabdaaabac",
+        "aaabac",
+        "aaabaaab",
+        "hello world",
+        "Hello 😊",
+        "ಕನ್ನಡ",
+        "नमस्ते",
+        ""
+    ]
 
-test_texts = [
-    "aaabdaaabac",
-    "aaabac",
-    "aaabaaab",
-    "hello world",
-    "Hello 😊",
-    "ಕನ್ನಡ",
-    "नमस्ते",
-    ""
-]
+    print("\n--- Tokenizer Testing ---")
 
-print("\n--- Encoding and Decoding Tests ---")
+    for text in test_texts:
 
-for text in test_texts:
+        encoded = tokenizer.encode(text)
+        decoded = tokenizer.decode(encoded)
 
-    encoded = tokenizer.encode(text)
-    decoded = tokenizer.decode(encoded)
+        print("\nOriginal text:", repr(text))
+        print("Encoded tokens:", encoded)
+        print("Decoded text:", repr(decoded))
+        print("Original bytes:", len(text.encode("utf-8")))
+        print("Token count:", len(encoded))
 
-    original_bytes = len(text.encode("utf-8"))
+        if encoded:
+            ratio = len(text.encode("utf-8")) / len(encoded)
+            print("Compression ratio:", round(ratio, 2))
 
-    print("\nOriginal text:", repr(text))
-    print("Encoded tokens:", encoded)
-    print("Decoded text:", repr(decoded))
-    print("Original byte count:", original_bytes)
-    print("Token count:", len(encoded))
+        print("Round-trip successful:", text == decoded)
 
-    if encoded:
-        ratio = original_bytes / len(encoded)
-        print("Compression ratio:", round(ratio, 2))
 
-    print("Round-trip successful:", text == decoded)
+if __name__ == "__main__":
+    main()

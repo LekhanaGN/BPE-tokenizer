@@ -1,16 +1,18 @@
+from .base import Tokenizer
 from .utils import get_stats, merge
 
 
-class BasicTokenizer:
+class BasicTokenizer(Tokenizer):
 
     def __init__(self):
-        self.merges = {}
-        self.vocab = {i: bytes([i]) for i in range(256)}
+        super().__init__()
 
     def train(self, text, vocab_size, verbose=False):
 
         if vocab_size < 256:
-            raise ValueError("Vocabulary size must be at least 256")
+            raise ValueError(
+                "Vocabulary size must be at least 256"
+            )
 
         num_merges = vocab_size - 256
 
@@ -18,7 +20,7 @@ class BasicTokenizer:
         original_count = len(tokens)
 
         self.merges = {}
-        self.vocab = {i: bytes([i]) for i in range(256)}
+        self.vocab = self.build_vocab()
 
         for i in range(num_merges):
 
@@ -28,7 +30,6 @@ class BasicTokenizer:
                 break
 
             pair = max(stats, key=stats.get)
-
             new_id = 256 + i
 
             tokens = merge(tokens, pair, new_id)
@@ -69,7 +70,9 @@ class BasicTokenizer:
 
             pair = min(
                 stats,
-                key=lambda p: self.merges.get(p, float("inf"))
+                key=lambda p: self.merges.get(
+                    p, float("inf")
+                )
             )
 
             if pair not in self.merges:
@@ -80,11 +83,3 @@ class BasicTokenizer:
             tokens = merge(tokens, pair, new_id)
 
         return tokens
-
-    def decode(self, tokens):
-
-        data = b"".join(
-            self.vocab[token_id] for token_id in tokens
-        )
-
-        return data.decode("utf-8", errors="replace")

@@ -1,0 +1,28 @@
+{
+    "version": 1,
+    "tokenizer_type": "BasicTokenizer",
+    "vocab_size": 259,
+    "merges": [
+        {
+            "pair": [
+                97,
+                97
+            ],
+            "id": 256
+        },
+        {
+            "pair": [
+                256,
+                97
+            ],
+            "id": 257
+        },
+        {
+            "pair": [
+                257,
+                98
+            ],
+            "id": 258
+        }
+    ]
+}

@@ -58,3 +58,33 @@ class BasicTokenizer:
             print("Compression ratio:", round(ratio, 2))
 
         return tokens
+
+    def encode(self, text):
+
+        tokens = list(text.encode("utf-8"))
+
+        while len(tokens) >= 2:
+
+            stats = get_stats(tokens)
+
+            pair = min(
+                stats,
+                key=lambda p: self.merges.get(p, float("inf"))
+            )
+
+            if pair not in self.merges:
+                break
+
+            new_id = self.merges[pair]
+
+            tokens = merge(tokens, pair, new_id)
+
+        return tokens
+
+    def decode(self, tokens):
+
+        data = b"".join(
+            self.vocab[token_id] for token_id in tokens
+        )
+
+        return data.decode("utf-8", errors="replace")

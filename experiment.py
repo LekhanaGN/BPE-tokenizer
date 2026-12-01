@@ -3,26 +3,44 @@ from tokenizer import BasicTokenizer
 
 tokenizer = BasicTokenizer()
 
-text = "aaabdaaabac"
+training_text = "aaabdaaabac"
 
-print("Training text:", text)
-print()
+print("Training text:", training_text)
 
-tokens = tokenizer.train(
-    text,
+tokenizer.train(
+    training_text,
     vocab_size=259,
     verbose=True
 )
 
-print("\nLearned merge rules:")
+test_texts = [
+    "aaabdaaabac",
+    "aaabac",
+    "aaabaaab",
+    "hello world",
+    "Hello 😊",
+    "ಕನ್ನಡ",
+    "नमस्ते",
+    ""
+]
 
-for pair, new_id in tokenizer.merges.items():
-    print(pair, "->", new_id)
+print("\n--- Encoding and Decoding Tests ---")
 
-print("\nLearned vocabulary:")
+for text in test_texts:
 
-for token_id, value in tokenizer.vocab.items():
-    if token_id >= 256:
-        print(token_id, "->", value)
+    encoded = tokenizer.encode(text)
+    decoded = tokenizer.decode(encoded)
 
-print("\nFinal tokens:", tokens)
+    original_bytes = len(text.encode("utf-8"))
+
+    print("\nOriginal text:", repr(text))
+    print("Encoded tokens:", encoded)
+    print("Decoded text:", repr(decoded))
+    print("Original byte count:", original_bytes)
+    print("Token count:", len(encoded))
+
+    if encoded:
+        ratio = original_bytes / len(encoded)
+        print("Compression ratio:", round(ratio, 2))
+
+    print("Round-trip successful:", text == decoded)

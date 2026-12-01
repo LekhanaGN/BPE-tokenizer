@@ -1,3 +1,7 @@
+## Live Demo
+
+[Launch IndicBPE Playground](https://bpe-tokenizerz.streamlit.app/)
+An Indic-aware byte-level BPE tokenizer built from scratch, featuring multilingual evaluation, approximately 10% token reduction for Kannada and Hindi, interactive merge visualization and a Streamlit playground.
 # IndicBPE
 
 **An Indic-aware byte-level BPE tokenizer built from scratch.**

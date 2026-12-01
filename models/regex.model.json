@@ -1,8 +1,17 @@
 {
     "version": 1,
     "tokenizer_type": "RegexTokenizer",
-    "vocab_size": 300,
+    "vocab_size": 307,
     "pattern": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?+\\p{L}+|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]++[\\r\\n]*|\\s*[\\r\\n]|\\s+(?!\\S)|\\s+",
+    "special_tokens": {
+        "<|endoftext|>": 300,
+        "<|pad|>": 301,
+        "<|bos|>": 302,
+        "<|eos|>": 303,
+        "<|user|>": 304,
+        "<|assistant|>": 305,
+        "<|system|>": 306
+    },
     "merges": [
         {
             "pair": [

@@ -1,72 +1,103 @@
-from tokenizer import BasicTokenizer, RegexTokenizer
+from tokenizer import RegexTokenizer
 
 
-def display_results(tokenizer, text):
+def display_results(tokenizer, text, allowed_special):
 
-    encoded = tokenizer.encode(text)
-    decoded = tokenizer.decode(encoded)
+    print("\nInput:", repr(text))
+    print("Allowed special:", allowed_special)
 
-    original_bytes = len(text.encode("utf-8"))
+    try:
 
-    print("Encoded tokens:", encoded)
+        tokens = tokenizer.encode(
+            text,
+            allowed_special=allowed_special
+        )
 
-    print("Token representations:", [
-        tokenizer.vocab[token]
-        for token in encoded
-    ])
+        print("Encoded tokens:", tokens)
 
-    print("Decoded text:", repr(decoded))
-    print("Original bytes:", original_bytes)
-    print("Token count:", len(encoded))
+        print("Token representations:", [
+            tokenizer.vocab[token]
+            for token in tokens
+        ])
 
-    if encoded:
+        decoded = tokenizer.decode(tokens)
 
-        ratio = original_bytes / len(encoded)
+        print("Decoded text:", repr(decoded))
 
-        print("Compression ratio:", round(ratio, 2))
+        print(
+            "Without special tokens:",
+            repr(
+                tokenizer.decode(
+                    tokens,
+                    skip_special=True
+                )
+            )
+        )
 
-    print("Round-trip successful:", text == decoded)
+        print("Token count:", len(tokens))
+        print("Round-trip successful:", decoded == text)
+
+    except ValueError as error:
+
+        print("Error:", error)
 
 
 def main():
 
-    basic = BasicTokenizer()
-    basic.load("models/basic.model.json")
+    tokenizer = RegexTokenizer()
 
-    regex_tokenizer = RegexTokenizer()
-    regex_tokenizer.load("models/regex.model.json")
+    tokenizer.load("models/regex.model.json")
 
-    test_texts = [
-        "hello123!!!",
-        "hello world",
-        "Python is fun.",
-        "Hello 😊",
-        "ಕನ್ನಡ",
-        "नमस्ते",
-        "AI123!!!",
-        "I'm learning BPE.",
-        "hello\nworld",
-        ""
-    ]
+    print("\nRegistered special tokens:")
 
-    for text in test_texts:
+    for token, token_id in tokenizer.special_tokens.items():
 
-        print("\n" + "=" * 50)
-        print("Input text:", repr(text))
-        print("=" * 50)
+        print(token, "->", token_id)
 
-        print("\n--- BasicTokenizer ---")
+    text = "<|bos|>hello world<|eos|>"
 
-        display_results(basic, text)
+    print("\n--- Test 1: Allow all special tokens ---")
 
-        print("\n--- RegexTokenizer ---")
+    display_results(tokenizer, text, "all")
 
-        print(
-            "Regex chunks:",
-            regex_tokenizer.split_text(text)
-        )
+    print("\n--- Test 2: Treat as ordinary text ---")
 
-        display_results(regex_tokenizer, text)
+    display_results(tokenizer, text, "none")
+
+    print("\n--- Test 3: Reject special tokens ---")
+
+    display_results(tokenizer, text, "none_raise")
+
+    print("\n--- Test 4: Allow selected special tokens ---")
+
+    display_results(
+        tokenizer,
+        text,
+        {"<|bos|>"}
+    )
+
+    print("\n--- Test 5: Conversation tokenization ---")
+
+    conversation = (
+        "<|system|>You are a helpful assistant."
+        "<|user|>What is BPE?"
+        "<|assistant|>BPE stands for Byte Pair Encoding."
+        "<|endoftext|>"
+    )
+
+    display_results(tokenizer, conversation, "all")
+
+    print("\n--- Test 6: Multilingual text ---")
+
+    display_results(
+        tokenizer,
+        "<|bos|>Hello 😊 ಕನ್ನಡ नमस्ते<|eos|>",
+        "all"
+    )
+
+    print("\n--- Test 7: Empty text ---")
+
+    display_results(tokenizer, "", "all")
 
 
 if __name__ == "__main__":

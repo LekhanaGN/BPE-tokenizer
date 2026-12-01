@@ -3,6 +3,7 @@
     "tokenizer_type": "BasicTokenizer",
     "vocab_size": 300,
     "pattern": null,
+    "special_tokens": {},
     "merges": [
         {
             "pair": [

@@ -298,3 +298,10 @@
 297: '್ನ' b'\xe0\xb3\x8d\xe0\xb2\xa8' <- (296, 263)
 298: '್ನ�' b'\xe0\xb3\x8d\xe0\xb2\xa8\xe0\xb2' <- (297, 256)
 299: '್ನಡ' b'\xe0\xb3\x8d\xe0\xb2\xa8\xe0\xb2\xa1' <- (298, 161)
+300: '<|endoftext|>' [SPECIAL]
+301: '<|pad|>' [SPECIAL]
+302: '<|bos|>' [SPECIAL]
+303: '<|eos|>' [SPECIAL]
+304: '<|user|>' [SPECIAL]
+305: '<|assistant|>' [SPECIAL]
+306: '<|system|>' [SPECIAL]

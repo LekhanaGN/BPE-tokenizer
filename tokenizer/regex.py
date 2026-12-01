@@ -35,6 +35,7 @@ class RegexTokenizer(Tokenizer):
         ]
 
         if "".join(chunks) != text:
+
             raise ValueError(
                 "Regex pattern does not cover the entire text"
             )
@@ -44,6 +45,7 @@ class RegexTokenizer(Tokenizer):
     def train(self, text, vocab_size, verbose=False):
 
         if vocab_size < 256:
+
             raise ValueError(
                 "Vocabulary size must be at least 256"
             )
@@ -62,6 +64,8 @@ class RegexTokenizer(Tokenizer):
         )
 
         self.merges = {}
+        self.special_tokens = {}
+        self.inverse_special_tokens = {}
         self.vocab = self.build_vocab()
 
         for i in range(num_merges):
@@ -142,7 +146,7 @@ class RegexTokenizer(Tokenizer):
 
         return tokens
 
-    def encode(self, text):
+    def encode_ordinary(self, text):
 
         chunks = self.split_text(text)
 
@@ -156,11 +160,121 @@ class RegexTokenizer(Tokenizer):
 
         return tokens
 
+    def encode(self, text, allowed_special="none_raise"):
+
+        special = {}
+
+        if allowed_special == "all":
+
+            special = self.special_tokens
+
+        elif allowed_special == "none":
+
+            special = {}
+
+        elif allowed_special == "none_raise":
+
+            for token in self.special_tokens:
+
+                if token in text:
+
+                    raise ValueError(
+                        f"Disallowed special token: {token}"
+                    )
+
+        elif isinstance(allowed_special, (set, frozenset)):
+
+            unknown = (
+                allowed_special - self.special_tokens.keys()
+            )
+
+            if unknown:
+
+                raise ValueError(
+                    f"Unknown special tokens: {unknown}"
+                )
+
+            special = {
+                token: token_id
+                for token, token_id in self.special_tokens.items()
+                if token in allowed_special
+            }
+
+        else:
+
+            raise ValueError(
+                "Invalid allowed_special argument"
+            )
+
+        if not special:
+
+            return self.encode_ordinary(text)
+
+        ordered_special = sorted(
+            special,
+            key=len,
+            reverse=True
+        )
+
+        special_pattern = (
+            "("
+            + "|".join(
+                regex.escape(token)
+                for token in ordered_special
+            )
+            + ")"
+        )
+
+        parts = regex.split(special_pattern, text)
+
+        tokens = []
+
+        for part in parts:
+
+            if part in special:
+
+                tokens.append(special[part])
+
+            else:
+
+                tokens.extend(
+                    self.encode_ordinary(part)
+                )
+
+        return tokens
+
+    def decode(self, tokens, skip_special=False):
+
+        byte_parts = []
+
+        for token_id in tokens:
+
+            if (
+                skip_special
+                and token_id in self.inverse_special_tokens
+            ):
+                continue
+
+            if token_id not in self.vocab:
+
+                raise ValueError(
+                    f"Unknown token ID: {token_id}"
+                )
+
+            byte_parts.append(self.vocab[token_id])
+
+        data = b"".join(byte_parts)
+
+        return data.decode("utf-8", errors="replace")
+
     def load(self, model_path):
 
         super().load(model_path)
 
         if self.pattern is None:
-            raise ValueError("Regex pattern missing from model")
+
+            raise ValueError(
+                "Regex pattern missing from model"
+            )
 
         self.compiled_pattern = regex.compile(self.pattern)

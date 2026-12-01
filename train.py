@@ -20,27 +20,43 @@ def main():
 
     basic.train(
         text,
-        vocab_size=vocab_size,
-        verbose=False
+        vocab_size=vocab_size
     )
 
     basic.save("models/basic")
 
     print("\n--- Regex Tokenizer Training ---\n")
 
-    regex_tokenizer = RegexTokenizer()
+    tokenizer = RegexTokenizer()
 
-    print("Regex chunks:")
-    print(regex_tokenizer.split_text(text))
-    print()
-
-    regex_tokenizer.train(
+    tokenizer.train(
         text,
-        vocab_size=vocab_size,
-        verbose=False
+        vocab_size=vocab_size
     )
 
-    regex_tokenizer.save("models/regex")
+    start_id = max(tokenizer.vocab) + 1
+
+    special_tokens = {
+        "<|endoftext|>": start_id,
+        "<|pad|>": start_id + 1,
+        "<|bos|>": start_id + 2,
+        "<|eos|>": start_id + 3,
+        "<|user|>": start_id + 4,
+        "<|assistant|>": start_id + 5,
+        "<|system|>": start_id + 6
+    }
+
+    tokenizer.register_special_tokens(special_tokens)
+
+    print("\nRegistered special tokens:")
+
+    for token, token_id in tokenizer.special_tokens.items():
+
+        print(token, "->", token_id)
+
+    print("\nTotal vocabulary size:", len(tokenizer.vocab))
+
+    tokenizer.save("models/regex")
 
 
 if __name__ == "__main__":
